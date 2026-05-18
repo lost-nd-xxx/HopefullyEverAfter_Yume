@@ -1,0 +1,17 @@
+charset,UTF-8
+name,master
+id,master
+type,shell
+
+craftmanw,ボトル猫
+
+seriko.use_self_alpha,1
+kero.seriko.alignmenttodesktop,free
+
+sakura.balloon.offsetxl,160
+sakura.balloon.offsetxr,20
+sakura.balloon.offsety,110
+
+menu.background.bitmap.filename,menu_background.png
+menu.foreground.bitmap.filename,menu_foreground.png
+menu.sidebar.bitmap.filename,menu_sidebar.png

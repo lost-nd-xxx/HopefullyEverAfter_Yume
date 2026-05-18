@@ -1,0 +1,17 @@
+charset,UTF-8
+type,ghost
+name,きっと、いつまでも幸せに暮らしました。
+
+craftman,lost_nd_xxx
+craftmanw,ろすえん
+craftmanurl,https://lnx.flop.jp/
+
+sakura.name,結芽
+kero.name,C062S-6D0ED-C6243-F36C7
+
+icon,icon.ico
+shiori,satori.dll
+
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/HopefullyEverAfter_Yume/main/
+
+

@@ -1,0 +1,7 @@
+charset,UTF-8
+type,ghost
+
+name,きっと、いつまでも幸せに暮らしました。
+directory,HopefullyEverAfter_Yume
+
+
