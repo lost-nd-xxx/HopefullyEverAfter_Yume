@@ -1,7 +1,7 @@
 charset,UTF-8
 file,delete.txtb264201b4493da902e72823f8e1e1529size=15date=2026-05-18T16:33:48
 file,install.txtec4e9a91293a82d10de91b620f5b6a90size=132date=2026-05-02T10:00:00
-file,readme.txtc1e580d56fc18af3a4c7572acfdb7cb8size=3534date=2026-05-18T16:31:51
+file,readme.txtd485ac1af8c810aa603287caa3ab3e30size=3498date=2026-05-18T16:31:51
 file,thumbnail.png3d1cf3f16a7e9029f1dcacbce6d6ebccsize=311523date=2026-05-18T16:34:57
 file,ghost/master/characters.ini77d913c9a0f32c671bcaad51981e708esize=56date=2026-05-02T10:00:00
 file,ghost/master/descript.txte8bca34e564b02fdef9c1e426c191490size=357date=2026-05-18T15:27:34
@@ -16,7 +16,7 @@ file,ghost/master/dic_randomtalk3.txt5ce0d19d27eca9e08eef880bad83e7cesize=3364
 file,ghost/master/dic_resource.txt695152555d6bc808ab804cf2e020b17fsize=769date=2026-05-18T15:45:02
 file,ghost/master/icon.icoba0305610046992a333adb249246cbaesize=9158date=2026-05-02T10:00:00
 file,ghost/master/replace_after.txt1963d07e3738fb22c896b765bbbe70a0size=117date=2026-05-18T15:36:51
-file,ghost/master/satori.dll62af8e85f804fa66cd0ee5a1e0d6dae3size=720896date=2026-05-02T10:00:00
+file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2026-05-02T10:00:00
 file,ghost/master/satori_bootconf.txt910136c268319686dd88180795009f14size=18date=2026-05-02T10:00:00
 file,ghost/master/satori_conf.txt1832f5373badf2f5d168a89bf5fab5f9size=1094date=2026-05-02T10:00:00
 file,ghost/master/satori_license.txt078ffc36f3374648bf523ae197f4765csize=944date=2026-05-02T10:00:00
