@@ -1,10 +1,10 @@
 charset,UTF-8
 file,delete.txt169adf0cb38186503ec217d8354b82f8size=14date=2026-05-18T16:33:48
 file,install.txtd2a7ed93f46322ceabaff6a381e4e478size=125date=2026-05-02T10:00:00
-file,readme.txtd485ac1af8c810aa603287caa3ab3e30size=3498date=2026-05-18T16:31:51
+file,readme.txtc38f29d5f8a3e963386cc29cd824a86dsize=3628date=2027-01-01T21:38:14
 file,thumbnail.png3d1cf3f16a7e9029f1dcacbce6d6ebccsize=311523date=2026-05-18T16:34:57
 file,ghost/master/characters.ini4ce1b8ba8c6ff5d164883c8b38608e4bsize=49date=2026-05-02T10:00:00
-file,ghost/master/descript.txta560504f7e717877d7e250d57acb25f0size=340date=2026-05-18T15:27:34
+file,ghost/master/descript.txt28b63f5912b982824b4407f48280ad51size=500date=2027-01-01T21:38:14
 file,ghost/master/dic_boot_and_end.txtcbf1b862c95c538a98d5071a31259db7size=1881date=2026-05-02T10:00:00
 file,ghost/master/dic_events.txtbfbb86a17f720782442e84061bafdfa8size=7604date=2026-05-18T15:35:19
 file,ghost/master/dic_input.txtcb38ba5041c6cde6d908db346a92185esize=647date=2026-05-18T15:38:00
@@ -76,3 +76,4 @@ file,shell/master/surface0202.pngf6be18540f21f6d70bf4165df78685b6size=114506d
 file,shell/master/surfaces.txt53954a04d3c6681d7082ff4c8de9c0d8size=4886date=2026-05-02T10:00:00
 file,shell/master/surfacetable.txta814ae9d8688d79fa8e3c0e0878885dfsize=1205date=2026-05-02T10:00:00
 file,shell/master/thumbnail.png5af39a09004f83f3bc65a908854f9c12size=21806date=2026-05-02T10:00:00
+file,.ukagaka/descript.txt5cb08ec64623a58c5a4e18a2ebc5f24fsize=374date=2027-01-01T21:38:14

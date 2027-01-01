@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,きっと、いつまでも幸せに暮らしました。
+uuid,H66CamTCAZOjsX6QZ8y44g==
+sakura.name,結芽
+kero.name,C062S-6D0ED-C6243-F36C7
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/HopefullyEverAfter_Yume/main/
+languages,Japanese
+tags,r15,original,self-harm,虐待
